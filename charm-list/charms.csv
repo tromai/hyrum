@@ -178,7 +178,6 @@ Telco,https://github.com/canonical/vault-k8s-operator,,manual
 ,https://github.com/canonical/landscape-server-operator,,auto
 ,https://github.com/canonical/lego-operator,,manual
 ,https://github.com/linbit/charmed-linstor,,auto
-,https://github.com/canonical/livepatch-k8s-operator,,manual
 ,https://git.launchpad.net/logstash-charm,,auto
 ,https://opendev.org/openstack/charm-manila,,auto
 ,https://opendev.org/openstack/charm-manila-dashboard,,auto
@@ -337,8 +336,6 @@ openstack-charmers,https://git.launchpad.net/~openstack-charmers/charms/+source/
 ,https://github.com/canonical/intel-device-plugins-k8s-operator,,auto-discover
 ,https://github.com/canonical/intro-to-charming-mc,,auto-discover
 ,https://github.com/canonical/irc-bridge-operator,,auto-discover
-,https://github.com/canonical/istio-beacon-k8s-operator,,auto-discover
-,https://github.com/canonical/istio-k8s-operator,,auto-discover
 ,https://github.com/canonical/jimm-k8s-operator,,auto-discover
 ,https://github.com/canonical/johnny,,auto-discover
 ,https://github.com/canonical/juju-introspect-operator,,auto-discover
@@ -360,7 +357,6 @@ openstack-charmers,https://git.launchpad.net/~openstack-charmers/charms/+source/
 ,https://github.com/canonical/layer-beats-base,,auto-discover
 ,https://github.com/canonical/layer-filebeat,,auto-discover
 ,https://github.com/canonical/ldap-integrator,,auto-discover
-,https://github.com/canonical/livepatch-machine-charm,,auto-discover
 ,https://github.com/canonical/maas-image-mirror-operator,,auto-discover
 ,https://github.com/canonical/maas-site-manager-k8s-operator,,auto-discover
 ,https://github.com/canonical/maubot-operator,,auto-discover
@@ -576,3 +572,8 @@ openstack-charmers,https://git.launchpad.net/~openstack-charmers/charms/+source/
 ,https://github.com/canonical/mimir-operators,,auto
 ,https://github.com/reductstore/reductstore-k8s,,auto
 ,https://github.com/canonical/gopkg-charmed,,auto
+,https://github.com/canonical/bingo,,auto
+,https://github.com/canonical/service-mesh,,auto
+,https://github.com/canonical/microcloud-operator,,auto
+,https://github.com/Abuelodelanada/pi-hole-operator,,auto
+,https://github.com/canonical/slurm-charms,,auto
